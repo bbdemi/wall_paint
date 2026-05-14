@@ -1,5 +1,6 @@
-##Hey00 everyone welcome to my git guide
+##Welcome to Gits
 
 Yo Jhonny here
+This is coming from dev adrian
 I am adding this from
 'feature-branch'
